@@ -1,0 +1,52 @@
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "etl_pipeline"
+version = "0.0.1"
+description = "Automated ETL pipeline collecting city, weather, airport, and flight data into MySQL"
+authors = [
+  { name = "smnfrse" },
+]
+
+readme = "README.md"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    
+]
+dependencies = [
+    "beautifulsoup4",
+    "ipython",
+    "jupyterlab",
+    "lat-lon-parser",
+    "loguru",
+    "notebook",
+    "numpy",
+    "pandas",
+    "pip",
+    "pymysql",
+    "pytest",
+    "python-dotenv",
+    "pytz",
+    "requests",
+    "ruff",
+    "sqlalchemy",
+    "tqdm",
+    "typer",
+]
+requires-python = ">=3.13"
+
+
+[tool.ruff]
+line-length = 99
+src = ["etl_pipeline"]
+include = ["pyproject.toml", "etl_pipeline/**/*.py"]
+
+[tool.ruff.lint]
+extend-select = ["I"]  # Add import sorting
+
+[tool.ruff.lint.isort]
+known-first-party = ["etl_pipeline"]
+force-sort-within-sections = true
+
