@@ -32,7 +32,8 @@ The repo contains the local version of the pipeline. After verifying it locally,
 
 The database has six tables: `cities` and `airports` hold relatively static reference data; `city_details`, `weather`, and `flights` accumulate time-stamped records with each pipeline run. A `cities_airports` bridging table handles the many-to-many relationship between cities and their nearby airports. The full schema is in `ETL_pipeline.sql`.
 
-![Database schema](path/to/schema-image.png)
+<img width="966" height="679" alt="image" src="https://github.com/user-attachments/assets/0d61112c-205f-4fc8-ba8c-b09fa2842090" />
+
 
 ## Project structure
 
@@ -56,3 +57,4 @@ The database has six tables: `cities` and `airports` hold relatively static refe
 ## Stack
 
 Python, pandas, BeautifulSoup, requests, SQLAlchemy, PyMySQL, Typer, MySQL, Google Cloud Platform (Cloud SQL, Cloud Functions, Cloud Scheduler)
+
